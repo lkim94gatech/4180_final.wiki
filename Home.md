@@ -58,7 +58,7 @@ Above is the LED and Speaker circuit that is wired on top of the vehicle
 Below the chassis is the rest of the wiring as well as the battery pack 
 Vcc is 3.3v Vdd is 5v
 **Schematic:**
-![Schematic](https://github.com/lkim94gatech/4180_final/assets/110474353/4e1925c9-55b4-4ae8-9c3d-2a591143ba7d)
+![Schematic](https://github.com/lkim94gatech/4180_final/assets/110474353/983467df-d524-4891-b59f-bcb5641e5d84)
 
 
 
