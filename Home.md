@@ -47,3 +47,5 @@ Non-electronics:
 * Bluefruit LE Connect, https://learn.adafruit.com/bluefruit-le-connect/ios-setup
 * [Zip ties](https://www.amazon.com/200PCS-Zip-Ties-Strength-Multi-Purpose/dp/B0C9X68BQZ/ref=asc_df_B0C9X68BQZ/?tag=hyprod-20&linkCode=df0&hvadid=693071814205&hvpos=&hvnetw=g&hvrand=8607249836524263173&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9010937&hvtargid=pla-2188951489098&psc=1&mcid=b66ebdcaf6e831848a7cb07a54fc5bd1&gad_source=1&gclid=CjwKCAjwoa2xBhACEiwA1sb1BAXhIFEOUNlf1wOY1_Vnsjq4THTlL37-ya84mIW4gFgSUkO63ieE2BoCljsQAvD_BwE) - to mount Ring Lamp
 * Wood or plastic as well as adhesive to mount distance sensors
+
+## Schematic
