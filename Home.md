@@ -1,4 +1,4 @@
-### ### Self Parking Car
+### Self Parking Car
 
 **Team Members: Joseph Gabel and Leandro Kim**
 
