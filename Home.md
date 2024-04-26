@@ -26,14 +26,15 @@ We decided to tackle our challenge primarily using distance sensors, placed in v
 
 ## Components
 Electronics:
-* Mbed LPC1768 https://www.sparkfun.com/products/9564
-* 
-* 
+* Mbed LPC1768, https://www.sparkfun.com/products/9564
+* uLCD-144G2, https://www.sparkfun.com/products/11377
+* Speaker, https://www.sparkfun.com/products/11089
 * 
 *
 * 
 * 
+* Wires, https://www.sparkfun.com/products/124
 * 
 * 
 * 
-* 
+Non-electronics:
