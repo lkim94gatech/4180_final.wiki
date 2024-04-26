@@ -4,5 +4,6 @@ Georgia Institute of Technology
 
 Download Presentation
 
-https://github.com/lkim94gatech/4180_final/assets/110474353/f4b660cc-d0ad-41a4-8f00-485f7811a0b8
+![Untitledvideo1-ezgif com-video-to-gif-converter](https://github.com/lkim94gatech/4180_final/assets/110474353/030829da-7b3b-4d39-a037-4e18ecf557c6)
+
 
