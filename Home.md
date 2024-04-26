@@ -394,3 +394,4 @@ int main()
 ## Future Additions
 
 There are many directions you could take this project, however we already have some libraries installed and setup to expand on the existing vehicle. Specifically, the RTOS library had been added for threading which would allow multiple autonomous functions to operate at the same time such as autonomous navigation along with parallel parking. Additionally, installing an 6DoF IMU Breakout - BM1270 could allow the vehicle to have greater accuracy when turning or accelerating and make minor adjustments based on the gyroscopic data. Overall, increasing versatility and enhancing performance.
+![22397_1_1](https://github.com/lkim94gatech/4180_final/assets/110474353/925bb9fa-0f6b-4d17-b1d3-6de0ed6d8eb2)
