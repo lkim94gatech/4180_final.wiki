@@ -1,6 +1,6 @@
-Team Members: Joseph Gabel and Leandro Kim
+**Team Members: Joseph Gabel and Leandro Kim**
 
-Georgia Institute of Technology
+**Georgia Institute of Technology**
 
 Download Presentation
 
