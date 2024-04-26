@@ -49,3 +49,17 @@ Non-electronics:
 * Wood or plastic as well as adhesive to mount distance sensors
 
 ## Schematic
+
+Here are some more images of the vehicle: 
+![73552063491__C2576F74-5467-4826-BDD8-F1ED8C48A661](https://github.com/lkim94gatech/4180_final/assets/110474353/3b57cd46-1ccf-45b4-a941-13143881a623)
+![IMG_1388](https://github.com/lkim94gatech/4180_final/assets/110474353/9ea7dbd4-74b3-4c44-b61f-f78e26400d1d)
+Above is the LED and Speaker circuit that is wired on top of the vehicle
+![IMG_1390](https://github.com/lkim94gatech/4180_final/assets/110474353/a29adab5-d98f-4807-9795-47b61cdd9151)
+Below the chassis is the rest of the wiring as well as the battery pack 
+**Schematic:**
+
+
+
+## Source Code
+All source code is included in this repository, as well as various iterations of the code as we developed it. The final project is titled "Self_Parking_Car_FINAL" 
+
