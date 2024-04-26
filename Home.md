@@ -35,16 +35,18 @@ Electronics:
 * 2 Hobby Gearmotors - 140 RPM, https://www.sparkfun.com/products/21245
 * Mono Audio Amp - TPA2005D1, https://www.sparkfun.com/products/11044
 * [16 Bits WS2812B SK6812 5050 RGB LED Ring Lamp](https://www.amazon.com/DIYmall-WS2812-WS2812B-Integrated-Drivers/dp/B0C7CD61WZ/ref=asc_df_B0C7CD61WZ/?tag=hyprod-20&linkCode=df0&hvadid=680659691475&hvpos=&hvnetw=g&hvrand=879256810963144922&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9010937&hvtargid=pla-2259823483582&mcid=69767ae1cde83e5b8f869eb1a111bb1a&gad_source=1&th=1)
-* 
-* 
+* Motor Driver - Dual TB6612FNG, https://www.sparkfun.com/products/14450
+* Adafruit Bluefruit LE UART Friend - Bluetooth Low Energy, https://www.adafruit.com/product/2479
 * 
 * Breadboard, https://www.sparkfun.com/products/12002
 * Wires, https://www.sparkfun.com/products/124
-* 2 Wheels - 65mm (Rubber Tire, Pair), https://www.sparkfun.com/products/13259
 * 
 * 
+* 
+
 Non-electronics:
 * Shadow Chassis, https://www.sparkfun.com/products/13301
-* 
-* 
-* 
+* 2 Wheels - 65mm (Rubber Tire, Pair), https://www.sparkfun.com/products/13259
+* Bluefruit LE Connect, https://learn.adafruit.com/bluefruit-le-connect/ios-setup
+* [Zip ties](https://www.amazon.com/200PCS-Zip-Ties-Strength-Multi-Purpose/dp/B0C9X68BQZ/ref=asc_df_B0C9X68BQZ/?tag=hyprod-20&linkCode=df0&hvadid=693071814205&hvpos=&hvnetw=g&hvrand=8607249836524263173&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9010937&hvtargid=pla-2188951489098&psc=1&mcid=b66ebdcaf6e831848a7cb07a54fc5bd1&gad_source=1&gclid=CjwKCAjwoa2xBhACEiwA1sb1BAXhIFEOUNlf1wOY1_Vnsjq4THTlL37-ya84mIW4gFgSUkO63ieE2BoCljsQAvD_BwE) - to mount Ring Lamp
+* Wood or plastic as well as adhesive to mount distance sensors
