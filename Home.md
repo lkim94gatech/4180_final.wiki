@@ -29,12 +29,22 @@ Electronics:
 * Mbed LPC1768, https://www.sparkfun.com/products/9564
 * uLCD-144G2, https://www.sparkfun.com/products/11377
 * Speaker, https://www.sparkfun.com/products/11089
+* 2 Ultrasonic Distance Sensors - HC-SR04, https://www.sparkfun.com/products/15569
+* Battery Holder to Barrel Jack Connector, https://www.sparkfun.com/products/9835
+* DC Barrel Jack Adapter - Female, https://www.sparkfun.com/products/10288
+* 2 Hobby Gearmotors - 140 RPM, https://www.sparkfun.com/products/21245
+* Mono Audio Amp - TPA2005D1, https://www.sparkfun.com/products/11044
+* [16 Bits WS2812B SK6812 5050 RGB LED Ring Lamp](https://www.amazon.com/DIYmall-WS2812-WS2812B-Integrated-Drivers/dp/B0C7CD61WZ/ref=asc_df_B0C7CD61WZ/?tag=hyprod-20&linkCode=df0&hvadid=680659691475&hvpos=&hvnetw=g&hvrand=879256810963144922&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9010937&hvtargid=pla-2259823483582&mcid=69767ae1cde83e5b8f869eb1a111bb1a&gad_source=1&th=1)
 * 
-*
 * 
 * 
+* Breadboard, https://www.sparkfun.com/products/12002
 * Wires, https://www.sparkfun.com/products/124
-* 
+* 2 Wheels - 65mm (Rubber Tire, Pair), https://www.sparkfun.com/products/13259
 * 
 * 
 Non-electronics:
+* Shadow Chassis, https://www.sparkfun.com/products/13301
+* 
+* 
+* 
