@@ -14,3 +14,7 @@ Download Presentation
 * Schematic
 * Main Code
 * Future Additions
+
+## Project Inspiration
+Earlier in the semester I had seen a commercial by Hyundai for a self parking car. When thinking of ideas for ECE 4180's Spring 2024 Team Design Project, I thought back to that commercial and pondered the feasibility of creating our own autonomous vehicle. 
+![Uploading 73552142470__04330185-5689-4878-88FC-9C897728304D.jpeg…]()
