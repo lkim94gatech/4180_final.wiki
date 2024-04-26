@@ -24,6 +24,9 @@ So that's what we set out to do. With the increasing number of autonomous vehicl
 
 We decided to tackle our challenge primarily using distance sensors, placed in very tactical locations. Allowing us to safely backup and park as well as parallel park autonomously, while controlling the vehicle via Bluetooth when not using the autonomous parking mode. The vehicle is controlled by the Bluetooth app which interfaces with the Mbed microcontroller. In manual control mode, the user can use the forward and backward arrow keys to move forward or backward, as well as the left and right arrow keys to rotate left and right respectfully. In autonomous mode, using the 4 digital buttons included in the arrow keys interface, the user can put the vehicle in autonomous reverse park mode, make a perfect right turn, put the vehicle in autonomous parallel park mode, or modify the colors on the LED ring light. A uLCD, speaker, and 16 pixel ring light, convey information to the user and allow for enhanced user interactions. 
 
+![Flowchart drawio](https://github.com/lkim94gatech/4180_final/assets/110474353/2a46fd35-396e-4932-8714-68b3a8377eb2)
+
+
 ## Components
 Electronics:
 * Mbed LPC1768, https://www.sparkfun.com/products/9564
