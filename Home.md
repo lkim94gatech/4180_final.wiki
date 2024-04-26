@@ -37,12 +37,9 @@ Electronics:
 * [16 Bits WS2812B SK6812 5050 RGB LED Ring Lamp](https://www.amazon.com/DIYmall-WS2812-WS2812B-Integrated-Drivers/dp/B0C7CD61WZ/ref=asc_df_B0C7CD61WZ/?tag=hyprod-20&linkCode=df0&hvadid=680659691475&hvpos=&hvnetw=g&hvrand=879256810963144922&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9010937&hvtargid=pla-2259823483582&mcid=69767ae1cde83e5b8f869eb1a111bb1a&gad_source=1&th=1)
 * Motor Driver - Dual TB6612FNG, https://www.sparkfun.com/products/14450
 * Adafruit Bluefruit LE UART Friend - Bluetooth Low Energy, https://www.adafruit.com/product/2479
-* 
+* Wall Adapter Power Supply - 5VDC 2A, https://www.sparkfun.com/products/15312
 * Breadboard, https://www.sparkfun.com/products/12002
 * Wires, https://www.sparkfun.com/products/124
-* 
-* 
-* 
 
 Non-electronics:
 * Shadow Chassis, https://www.sparkfun.com/products/13301
